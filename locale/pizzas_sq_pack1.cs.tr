@@ -1,4 +1,4 @@
-# textdomain: pizzas
+# textdomain: pizzas_sq_pack1
 Pizza=Pizza
 Base=Základní
 Square=Čtvercová
@@ -8,4 +8,5 @@ Spinachi=Špenátová
 Salami=Salámová
 Mozarella=Mozarella
 Baked=Pečené
+
 dough=těsto
