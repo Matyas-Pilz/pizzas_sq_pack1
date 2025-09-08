@@ -1,0 +1,8 @@
+--pizzas.register_pizza("sq_pizzaname_createrinitials", {description = "Pizza Name (square)",mesh = "pizzas_sqbig.obj",tiles = {"down","sides","top"},palette = nil})
+local S = core.get_translator("pizzas_sq_pack1")
+
+pizzas.register_pizza("sq_only_baked_dough_mp", {description = "Baked pizza dough (square)",mesh = "pizzas_sqbig.obj",tiles = {"pizzas_sq_base1.png","pizzas_sq_sides1.png","pizzas_sq_base1.png"},palette = nil})
+pizzas.register_pizza("sq_ham_mp", {description = S("Pizza").." "..S("Ham").." ("..S("square")..")",mesh = "pizzas_sqbig.obj",tiles = {"pizzas_sq_base1.png","pizzas_sq_sides1.png","pizzas_sq_base1.png^pizzas_sqlayer_ketchup.png^pizzas_sqlayer_ham.png"},palette = nil})
+pizzas.register_pizza("sq_mozarella_mp", {description = S("Pizza").." "..S("Mozarella").." ("..S("square")..")",mesh = "pizzas_sqbig.obj",tiles = {"pizzas_sq_base1.png","pizzas_sq_sides1.png","pizzas_sq_base1.png^pizzas_sqlayer_ketchup.png^pizzas_sqlayer_ham.png^pizzas_sqlayer_mozarella.png"},palette = nil})
+pizzas.register_pizza("sq_salami_mp", {description = S("Pizza").." "..S("Salami").." ("..S("square")..")",mesh = "pizzas_sqbig.obj",tiles = {"pizzas_sq_base1.png","pizzas_sq_sides1.png","pizzas_sq_base1.png^pizzas_sqlayer_ketchup.png^pizzas_sqlayer_ham.png^pizzas_sqlayer_salami.png"},palette = nil})
+pizzas.register_pizza("sq_spinach_mp", {description = S("Pizza").." "..S("Spinachi").." ("..S("square")..")",mesh = "pizzas_sqbig.obj",tiles = {"pizzas_sq_base1.png","pizzas_sq_sides1.png","pizzas_sq_base1.png^pizzas_sqlayer_cheese.png^pizzas_sqlayer_ham.png^pizzas_sqlayer_spinach.png"},palette = nil})
